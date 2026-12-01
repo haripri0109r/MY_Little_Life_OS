@@ -1,0 +1,22 @@
+# Maven & Java
+backend/target/
+*.class
+*.jar
+*.war
+*.ear
+*.log
+
+# Local secrets & overrides
+.env
+.env.local
+backend/src/main/resources/application-local.properties
+
+# IDEs & OS
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+.DS_Store
+Thumbs.db
